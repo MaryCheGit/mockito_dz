@@ -1,0 +1,7 @@
+ru\productstar\mockito\repository\CustomerRepositoryTest.class
+ru\productstar\mockito\repository\InitRepositoryTest.class
+ru\productstar\mockito\service\CustomerServiceTest.class
+ru\productstar\mockito\repository\ProductRepositoryTest.class
+ru\productstar\mockito\service\WarehouseServiceTest.class
+ru\productstar\mockito\repository\WarehouseRepositoryTest.class
+ru\productstar\mockito\service\OrderServiceTest.class

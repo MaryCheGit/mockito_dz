@@ -1,0 +1,15 @@
+ru\productstar\mockito\repository\CustomerRepository.class
+ru\productstar\mockito\repository\InitRepository.class
+ru\productstar\mockito\service\WarehouseService.class
+ru\productstar\mockito\model\Warehouse.class
+ru\productstar\mockito\model\Stock.class
+ru\productstar\mockito\service\OrderService.class
+ru\productstar\mockito\model\Customer.class
+ru\productstar\mockito\repository\OrderRepository.class
+ru\productstar\mockito\model\Product.class
+ru\productstar\mockito\ProductNotFoundException.class
+ru\productstar\mockito\repository\ProductRepository.class
+ru\productstar\mockito\model\Delivery.class
+ru\productstar\mockito\service\CustomerService.class
+ru\productstar\mockito\model\Order.class
+ru\productstar\mockito\repository\WarehouseRepository.class
